@@ -1,0 +1,27 @@
+# Data en media
+data/
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.m4a
+*.wav
+
+# Geheimen
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
